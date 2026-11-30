@@ -1,0 +1,4 @@
+streamlit
+faster-whisper
+opencc-python-reimplemented
+av

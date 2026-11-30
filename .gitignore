@@ -1,0 +1,26 @@
+# Python 暫存與編譯檔
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# 虛擬環境
+.venv/
+venv/
+env/
+
+# 編輯器與系統檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 測試用音檔與轉錄輸出檔（避免把大型音訊或敏感逐字稿推上 GitHub）
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.srt
+*_逐字稿.txt
